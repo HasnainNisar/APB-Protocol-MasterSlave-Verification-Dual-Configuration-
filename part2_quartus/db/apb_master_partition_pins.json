@@ -1,0 +1,597 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "done",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[0]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[1]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[2]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[3]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[4]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[5]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[6]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[7]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[8]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[9]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[10]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[11]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[12]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[13]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[14]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[15]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[16]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[17]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[18]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[19]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[20]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[21]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[22]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[23]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[24]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[25]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[26]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[27]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[28]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[29]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[30]",
+					"strict" : false
+				},
+				{
+					"name" : "rdata_out[31]",
+					"strict" : false
+				},
+				{
+					"name" : "slverr_out",
+					"strict" : false
+				},
+				{
+					"name" : "PSEL",
+					"strict" : false
+				},
+				{
+					"name" : "PENABLE",
+					"strict" : false
+				},
+				{
+					"name" : "PWRITE",
+					"strict" : false
+				},
+				{
+					"name" : "PADDR[0]",
+					"strict" : false
+				},
+				{
+					"name" : "PADDR[1]",
+					"strict" : false
+				},
+				{
+					"name" : "PADDR[2]",
+					"strict" : false
+				},
+				{
+					"name" : "PADDR[3]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[3]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[4]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[5]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[6]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[7]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[8]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[9]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[10]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[11]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[12]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[13]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[14]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[15]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[16]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[17]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[18]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[19]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[20]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[21]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[22]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[23]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[24]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[25]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[26]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[27]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[28]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[29]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[30]",
+					"strict" : false
+				},
+				{
+					"name" : "PWDATA[31]",
+					"strict" : false
+				},
+				{
+					"name" : "PREADY",
+					"strict" : false
+				},
+				{
+					"name" : "PCLK",
+					"strict" : false
+				},
+				{
+					"name" : "PRESETn",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[0]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[1]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[2]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[3]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[4]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[5]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[6]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[7]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[8]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[9]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[10]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[11]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[12]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[13]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[14]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[15]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[16]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[17]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[18]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[19]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[20]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[21]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[22]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[23]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[24]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[25]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[26]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[27]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[28]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[29]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[30]",
+					"strict" : false
+				},
+				{
+					"name" : "PRDATA[31]",
+					"strict" : false
+				},
+				{
+					"name" : "PSLVERR",
+					"strict" : false
+				},
+				{
+					"name" : "start",
+					"strict" : false
+				},
+				{
+					"name" : "wr_en",
+					"strict" : false
+				},
+				{
+					"name" : "addr_in[0]",
+					"strict" : false
+				},
+				{
+					"name" : "addr_in[1]",
+					"strict" : false
+				},
+				{
+					"name" : "addr_in[2]",
+					"strict" : false
+				},
+				{
+					"name" : "addr_in[3]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[0]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[1]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[2]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[3]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[4]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[5]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[6]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[7]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[8]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[9]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[10]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[11]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[12]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[13]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[14]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[15]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[16]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[17]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[18]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[19]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[20]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[21]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[22]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[23]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[24]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[25]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[26]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[27]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[28]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[29]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[30]",
+					"strict" : false
+				},
+				{
+					"name" : "wdata_in[31]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

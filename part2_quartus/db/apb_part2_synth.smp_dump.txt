@@ -1,0 +1,5 @@
+
+State Machine - |apb_master|state
+Name state.ACCESS 
+state.IDLE 0 
+state.ACCESS 1 

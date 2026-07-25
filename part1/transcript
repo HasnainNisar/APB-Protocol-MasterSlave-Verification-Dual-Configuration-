@@ -1,0 +1,74 @@
+# Compile of part2_apb_master.v was successful.
+# Compile of part2_apb_slave_tb.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim -gui work.testbench
+# vsim -gui work.testbench 
+# Start time: 15:44:05 on Jul 23,2026
+# Loading work.testbench
+# Loading work.apb_master
+add wave -position insertpoint  \
+sim:/testbench/S_IDLE \
+sim:/testbench/S_ACCESS \
+sim:/testbench/PCLK \
+sim:/testbench/PRESETn \
+sim:/testbench/start \
+sim:/testbench/wr_en \
+sim:/testbench/addr_in \
+sim:/testbench/wdata_in \
+sim:/testbench/done \
+sim:/testbench/rdata_out \
+sim:/testbench/slverr_out \
+sim:/testbench/PSEL \
+sim:/testbench/PENABLE \
+sim:/testbench/PWRITE \
+sim:/testbench/PADDR \
+sim:/testbench/PWDATA \
+sim:/testbench/PRDATA \
+sim:/testbench/PREADY \
+sim:/testbench/PSLVERR \
+sim:/testbench/i \
+sim:/testbench/mem \
+sim:/testbench/s_state \
+sim:/testbench/wait_count \
+sim:/testbench/wait_target \
+sim:/testbench/wait_gen
+run -all
+# [85000] WRITE addr=0 data=0 PSLVERR=0
+# [155000] READ  addr=0 data=0 PSLVERR=0  OK         0
+# [235000] WRITE addr=1 data=100 PSLVERR=0
+# [325000] READ  addr=1 data=100 PSLVERR=0  OK       100
+# [385000] WRITE addr=2 data=200 PSLVERR=0
+# [455000] READ  addr=2 data=200 PSLVERR=0  OK       200
+# [535000] WRITE addr=3 data=300 PSLVERR=0
+# [625000] READ  addr=3 data=300 PSLVERR=0  OK       300
+# [685000] WRITE addr=4 data=400 PSLVERR=1
+# [755000] READ  addr=4 data=400 PSLVERR=1  OK       400
+# [835000] WRITE addr=5 data=500 PSLVERR=1
+# [925000] READ  addr=5 data=500 PSLVERR=1  OK       500
+# [985000] WRITE addr=6 data=600 PSLVERR=1
+# [1055000] READ  addr=6 data=600 PSLVERR=1  OK       600
+# [1135000] WRITE addr=7 data=700 PSLVERR=1
+# [1225000] READ  addr=7 data=700 PSLVERR=1  OK       700
+# [1285000] WRITE addr=8 data=800 PSLVERR=1
+# [1355000] READ  addr=8 data=800 PSLVERR=1  OK       800
+# [1435000] WRITE addr=9 data=900 PSLVERR=1
+# [1525000] READ  addr=9 data=900 PSLVERR=1  OK       900
+# [1585000] WRITE addr=10 data=1000 PSLVERR=1
+# [1655000] READ  addr=10 data=1000 PSLVERR=1  OK      1000
+# [1735000] WRITE addr=11 data=1100 PSLVERR=1
+# [1825000] READ  addr=11 data=1100 PSLVERR=1  OK      1100
+# [1885000] WRITE addr=12 data=1200 PSLVERR=1
+# [1955000] READ  addr=12 data=1200 PSLVERR=1  OK      1200
+# [2035000] WRITE addr=13 data=1300 PSLVERR=1
+# [2125000] READ  addr=13 data=1300 PSLVERR=1  OK      1300
+# [2185000] WRITE addr=14 data=1400 PSLVERR=1
+# [2255000] READ  addr=14 data=1400 PSLVERR=1  OK      1400
+# [2335000] WRITE addr=15 data=1500 PSLVERR=1
+# [2425000] READ  addr=15 data=1500 PSLVERR=1  OK      1500
+# Simulation finished.
+# ** Note: $finish    : Z:/Inspire NED/APB_LAB/part2/part2_apb_slave_tb.v(190)
+#    Time: 2445 ns  Iteration: 0  Instance: /testbench
+# 1
+# Break in Module testbench at Z:/Inspire NED/APB_LAB/part2/part2_apb_slave_tb.v line 190
+# End time: 22:28:37 on Jul 23,2026, Elapsed time: 6:44:32
+# Errors: 0, Warnings: 5

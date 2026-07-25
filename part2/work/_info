@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dZ:/Inspire NED/APB_LAB/part1
+vapb_master
+Z0 !s110 1785003307
+!i10b 1
+!s100 JKfD?4Y4H0JVFo48[KSL60
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IWb2C<f7b9z0k5@ZLf7VO=0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dZ:/Inspire NED/APB_LAB/part2
+w1784801415
+8Z:/Inspire NED/APB_LAB/part2/part2_apb_master.v
+FZ:/Inspire NED/APB_LAB/part2/part2_apb_master.v
+!i122 2
+L0 7 85
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1785003307.000000
+!s107 Z:/Inspire NED/APB_LAB/part2/part2_apb_master.v|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/Inspire NED/APB_LAB/part2/part2_apb_master.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vtestbench
+R0
+!i10b 1
+!s100 JE>z;G>Lc2cR[ZVg?fUV`2
+R1
+IKDa;eLEM<T3UK]7Loe4<z1
+R2
+R3
+w1784801418
+8Z:/Inspire NED/APB_LAB/part2/part2_apb_slave_tb.v
+FZ:/Inspire NED/APB_LAB/part2/part2_apb_slave_tb.v
+!i122 3
+L0 9 185
+R4
+r1
+!s85 0
+31
+R5
+!s107 Z:/Inspire NED/APB_LAB/part2/part2_apb_slave_tb.v|
+!s90 -reportprogress|300|-work|work|-stats=none|Z:/Inspire NED/APB_LAB/part2/part2_apb_slave_tb.v|
+!i113 1
+R6
+R7
